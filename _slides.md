@@ -1,0 +1,7 @@
+![WatchfulAnvil-v09_slides_Page 1](https://github.com/user-attachments/assets/a504901e-5f09-4f47-80ec-25801b11e03b)
+![WatchfulAnvil-v09_slides_Page 2](https://github.com/user-attachments/assets/7f80bf0a-79bb-4658-b598-59068e3897d4)
+![WatchfulAnvil-v09_slides_Page 3](https://github.com/user-attachments/assets/a1852174-be79-4bea-9d21-0c56a6e6d5d1)
+![WatchfulAnvil-v09_slides_Page 4](https://github.com/user-attachments/assets/34b59c36-c5a8-423b-a383-a4e8e790a64b)
+![WatchfulAnvil-v09_slides_Page 5](https://github.com/user-attachments/assets/620eb8d2-5c8a-43a3-947f-0fab6efae188)
+![WatchfulAnvil-v09_slides_Page 6](https://github.com/user-attachments/assets/efe57d1c-d85c-41f6-a6a5-955951642829)
+![WatchfulAnvil-v09_slides_Page 7](https://github.com/user-attachments/assets/84d666b0-5c51-4f2d-9966-24d7c84ce43f)
